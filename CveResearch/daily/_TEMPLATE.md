@@ -1,14 +1,14 @@
-# Security Research Log — 2026-11-28
+# Security Research Log — 2026-12-3
 
-- Issue or advisory: CVE-2026-45627
-- Platform / product: Arcane
-- Vulnerability class: High 8.2
-- Impact summary: CVE-2026-45627 is a high-severity (CVSS 8.2, CWE-79) reflected cross-site scripting (XSS) vulnerability in Arcane (versions prior to 1.19.0), a web interface for managing Docker containers, images, networks, and volumes
-- Affected versions: Arcane 1.92.0
+- Issue or advisory: CVE-2026-132165
+- Platform / product: Drupal
+- Vulnerability class: Critical 
+- Impact summary: CVE-2026-132165 (also known as Fail2Install) is a critical/high-severity vulnerability in Drupal core (SA-CORE-2026-017) that allows unauthenticated attackers to re-trigger the installation process (install.php) under specific failure conditions, leading to site takeover or remote code execution (RCE). It is actively exploited in the wild and is listed in CISA's Known Exploited Vulnerabilities (KEV) catalog
+- Affected versions: Drupal core < 10.6.22, 11.0.0 to < 11.3.22, and 11.4.0 to < 11.4.13
 - Fixed version or mitigation: mitigated
 - Status: mitigated
-- References: https://www.google.com/search?q=cve+2026+45627&oq=cve+2026+45627&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABjvBTIKCAIQABiABBiiBDIGCAMQRRg9MgYIBBBFGD0yBggFEEUYPNIBCDM4NTdqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8
+- References: https://www.google.com/search?q=cve+2026+132165&oq=cve+2026+132165&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg90gEIMzIzNWowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8
 - Evidence (sanitized):
-- Notes / next steps: continuing demonstrationfor evidence
+- Notes / next steps: 
 
 Do not include exploit code, credentials, personal data, or sensitive target details.
