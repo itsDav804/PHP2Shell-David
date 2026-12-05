@@ -1,4 +1,4 @@
-# Security Research Log — 2026-12-4
+# Security Research Log — 2026-12-5
 
 - Issue or advisory: CVE-2026-103663
 - Platform / product: Ollama
